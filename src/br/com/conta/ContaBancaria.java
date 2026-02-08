@@ -2,7 +2,7 @@ package br.com.conta;
 
 public class ContaBancaria {
 
-    private double saldo = 0;
+    private double saldo = 1000;
 
     public void depositar(double valor) {
         if (valor <= 0) {
